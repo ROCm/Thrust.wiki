@@ -16,7 +16,7 @@ Serial No.  |  Thrust API                                            |  HIP/CUDA
 14          |  thrust::device_malloc                                 |  Supported    |  **Supported**
 15          |  thrust::raw_pointer_cast                              |  Supported    |  **Supported**
 16          |  thrust::device_free                                   |  Supported    |  **Supported**
-17          |  thrust::sort                                          |  **In-progress**  |  **Supported**
+17          |  thrust::sort                                          |**In-progress**  |  **Supported**
 18          |  thrust::device_pointer_cast                           |  Supported    |  **Supported**
 19          |  thrust::for_each                                      |  Supported    |  **Supported**
 20          |  thrust::make_transform_iterator                       |  Supported    |  **Supported**
@@ -35,7 +35,7 @@ Serial No.  |  Thrust API                                            |  HIP/CUDA
 33          |  thrust::device_ptr                                    |  Supported    |  **Supported**
 34          |  thrust::make_zip_iterator                             |  Supported    |  **Supported**
 35          |  thrust::copy                                          |  Supported    |  **Supported**
-36          |  thrust::stable_sort_by_key                            |  **In-progress**  |  **Supported**
+36          |  thrust::stable_sort_by_key                            |**In-progress**  |  **Supported**
 37          |  thrust::sequence                                      |  Supported    |  **Supported**
 38          |  thrust::inner_product                                 |  Supported    |  **Supported**
 39          |  thrust::plus                                          |  Supported    |  **Supported**
