@@ -74,6 +74,6 @@ Serial No.  |  Thrust API                                            |  HIP/CUDA
 72          |  thrust::pair                                          |  Supported    |  **Supported**
 73          |  thrust:sort_by_key                                    |  Supported    |  **Supported**
 74          |  thrust::copy_if                                       |  Supported    |  **Supported**
-75          |  thrust::find_if                                       |  Supported    |  In-progress
-76          |  thrust::find                                          |  Supported    |  In-progress
-77          |  thrust::max_element                                   |  Supported    |  In-progress
+75          |  thrust::find_if                                       |  Supported    |  **Supported**
+76          |  thrust::find                                          |  Supported    |  **Supported**
+77          |  thrust::max_element                                   |  Supported    |  **Supported**
