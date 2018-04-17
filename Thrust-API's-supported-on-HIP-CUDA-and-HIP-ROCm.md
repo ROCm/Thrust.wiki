@@ -85,4 +85,4 @@ Serial No.  |  Thrust API                                            |  HIP/CUDA
 83          |  thrust::partition_copy                                |  Supported    |**Supported**
 84          |  thrust::unique_copy                                   |  Supported    |**Supported**
 85          |  thrust::reverse                                       |  Supported    |**Supported**
-86          |  thrust::reduceBlock                                   |**In-progress**|**In-progress**
+
