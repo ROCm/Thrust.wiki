@@ -80,9 +80,9 @@ Serial No.  |  Thrust API                                            |  HIP/CUDA
 78          |  thrust::normal_distribution                           |  Supported    |**Supported**
 79          |  thrust::min                                           |  Supported    |**Supported**
 80          |  thrust::greater<>                                     |  Supported    |**Supported**
-81          |  thrust::make_constant_iterator                        |**In-progress**|**In-progress**
-82          |  thrust::unique_by_key                                 |**In-progress**|**In-progress**
-83          |  thrust::partition_copy                                |**In-progress**|**In-progress**
-84          |  thrust::unique_copy                                   |**In-progress**|**In-progress**
-85          |  thrust::reverse                                       |**In-progress**|**In-progress**
+81          |  thrust::make_constant_iterator                        |  Supported    |**Supported**
+82          |  thrust::unique_by_key                                 |  Supported    |**Supported**
+83          |  thrust::partition_copy                                |  Supported    |**Supported**
+84          |  thrust::unique_copy                                   |  Supported    |**Supported**
+85          |  thrust::reverse                                       |  Supported    |**Supported**
 86          |  thrust::reduceBlock                                   |**In-progress**|**In-progress**
